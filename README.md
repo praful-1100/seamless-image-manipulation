@@ -1,27 +1,26 @@
 # Seamless Image Manipulation
 
-A Python-based image manipulation project using OpenCV and Jupyter Notebook for seamless image editing, blending, and processing techniques.
+A computer vision project built using Python, OpenCV, and Google Colab for seamless image manipulation and processing.
 
 ---
 
 ## 📌 Project Overview
 
-This project demonstrates seamless image manipulation techniques using computer vision concepts.  
-The notebook includes image preprocessing, manipulation, blending, masking, and transformation operations using Python libraries.
+This project demonstrates image manipulation techniques using OpenCV inside Google Colab.  
+The notebook performs various computer vision operations such as image blending, masking, transformations, and seamless editing.
 
-The main goal of this project is to explore practical image processing workflows with OpenCV.
+The project is designed for experimentation and learning in image processing workflows.
 
 ---
 
 ## 🚀 Features
 
-- Image Loading & Processing
-- Seamless Image Blending
-- Masking Operations
-- Image Transformations
-- OpenCV-based Manipulation
-- Jupyter Notebook Implementation
-- Visualization of Results
+- Image Processing with OpenCV
+- Seamless Image Manipulation
+- Image Blending & Masking
+- Real-time Visualization
+- Google Colab Compatible
+- Jupyter Notebook Based Workflow
 
 ---
 
@@ -31,7 +30,7 @@ The main goal of this project is to explore practical image processing workflows
 - OpenCV
 - NumPy
 - Matplotlib
-- Jupyter Notebook
+- Google Colab
 
 ---
 
@@ -48,7 +47,23 @@ seamless-image-manipulation/
 
 ---
 
-## ⚙️ Installation
+## ▶️ Run on Google Colab
+
+Open the notebook in Google Colab:
+
+1. Upload the `.ipynb` notebook to Google Colab
+2. Run cells step by step
+3. Upload required images when prompted
+
+Google Colab Link:
+
+```text
+Add Your Colab Link Here
+```
+
+---
+
+## ⚙️ Installation (Optional for Local Setup)
 
 Clone the repository:
 
@@ -56,7 +71,7 @@ Clone the repository:
 git clone https://github.com/praful-1100/seamless-image-manipulation.git
 ```
 
-Move into the project directory:
+Move into project folder:
 
 ```bash
 cd seamless-image-manipulation
@@ -70,37 +85,18 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Usage
-
-Run the Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-Open:
-
-```bash
-seamless_image_manipulation.ipynb
-```
-
-Execute notebook cells step by step to perform image manipulation tasks.
-
----
-
 ## 📸 Sample Operations
 
 - Seamless Cloning
 - Image Masking
 - Object Blending
-- Color Transformations
 - Image Enhancement
+- Color Manipulation
+- OpenCV Transformations
 
 ---
 
 ## 📦 Requirements
-
-Example dependencies:
 
 ```txt
 opencv-python
@@ -109,7 +105,7 @@ matplotlib
 jupyter
 ```
 
-Generate automatically using:
+Generate requirements automatically:
 
 ```bash
 pip freeze > requirements.txt
@@ -121,11 +117,11 @@ pip freeze > requirements.txt
 
 This project helps in understanding:
 
-- Computer Vision Basics
+- Computer Vision Fundamentals
 - OpenCV Image Operations
-- Image Blending Techniques
-- Practical Python for CV
-- Notebook-based Experimentation
+- Practical Image Manipulation
+- Google Colab Workflow
+- Python-based CV Applications
 
 ---
 
@@ -134,10 +130,10 @@ This project helps in understanding:
 Contributions are welcome.
 
 1. Fork the repository
-2. Create a feature branch
+2. Create a new branch
 3. Commit changes
-4. Push to branch
-5. Open a Pull Request
+4. Push changes
+5. Create a Pull Request
 
 ---
 
@@ -151,4 +147,4 @@ This project is open-source and available under the MIT License.
 
 Praful Kakade
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/praful-1100
