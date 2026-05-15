@@ -53,7 +53,7 @@ seamless-image-manipulation/
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/seamless-image-manipulation.git
+git clone https://github.com/praful-1100/seamless-image-manipulation.git
 ```
 
 Move into the project directory:
